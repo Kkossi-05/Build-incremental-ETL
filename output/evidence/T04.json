@@ -1,0 +1,24 @@
+{
+  "run": {
+    "source": "tests/batch_updates_SYNTHETIC.csv",
+    "status": "SUCCESS",
+    "message": "loaded 5 rows",
+    "rows_read": 7,
+    "rows_rejected": 0,
+    "rows_skipped_by_watermark": 1,
+    "rows_collapsed_in_batch": 1,
+    "rows_inserted": 2,
+    "rows_updated": 3,
+    "watermark_before": "2026-01-07T23:00:00Z",
+    "watermark_after": "2026-01-08T05:00:00Z"
+  },
+  "ORDER-0030": [
+    "pending",
+    123
+  ],
+  "ORDER-0010": [
+    "closed",
+    500
+  ],
+  "ORDER-0005_unchanged": true
+}

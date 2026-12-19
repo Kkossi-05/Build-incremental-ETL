@@ -1,0 +1,10 @@
+run_id,source,status,message,rows_read,rows_rejected,rows_skipped_by_watermark,rows_collapsed_in_batch,rows_inserted,rows_updated,watermark_before,watermark_after
+1,tests/baseline_rows_001-100_DERIVED.csv,SUCCESS,loaded 100 rows,100,0,0,0,100,0,,2026-01-05T11:00:00Z
+2,data/practice-data.csv,SUCCESS,loaded 60 rows,160,0,100,0,60,0,2026-01-05T11:00:00Z,2026-01-07T23:00:00Z
+3,tests/batch_updates_SYNTHETIC.csv,SUCCESS,loaded 5 rows,7,0,1,1,2,3,2026-01-07T23:00:00Z,2026-01-08T05:00:00Z
+4,tests/batch_updates_SYNTHETIC.csv,NO_NEW_DATA,nothing newer than the watermark,7,0,7,0,0,0,2026-01-08T05:00:00Z,2026-01-08T05:00:00Z
+5,tests/header_only.csv,NO_NEW_DATA,"header only, no records",0,0,0,0,0,0,2026-01-08T05:00:00Z,2026-01-08T05:00:00Z
+6,tests/empty_0bytes.csv,ERROR,"source file is empty (0 bytes, no header)",0,0,0,0,0,0,2026-01-08T05:00:00Z,2026-01-08T05:00:00Z
+7,tests/does_not_exist.csv,ERROR,source file not found,0,0,0,0,0,0,2026-01-08T05:00:00Z,2026-01-08T05:00:00Z
+8,tests/missing_columns_SYNTHETIC.csv,ERROR,"missing columns: ['amount', 'status']",0,0,0,0,0,0,2026-01-08T05:00:00Z,2026-01-08T05:00:00Z
+9,tests/batch_invalid_SYNTHETIC.csv,SUCCESS_WITH_REJECTS,loaded 1 rows; 5 rows rejected (see rejects table),6,5,0,0,1,0,2026-01-08T05:00:00Z,2026-01-09T00:00:00Z

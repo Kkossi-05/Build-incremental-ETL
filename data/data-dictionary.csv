@@ -1,0 +1,7 @@
+field,example,meaning_or_unit
+event_id,EVENT-0001,Synthetic identifier; preserve as text
+order_id,ORDER-0001,Synthetic identifier; preserve as text
+updated_at,2026-01-01T08:00:00Z,ISO date/time
+region,North,Region; fictional practice value
+amount,426,Amount; fictional practice value
+status,open,Status; fictional practice value

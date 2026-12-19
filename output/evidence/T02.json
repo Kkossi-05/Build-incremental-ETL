@@ -1,0 +1,58 @@
+{
+  "runs": {
+    "header_only": {
+      "source": "tests/header_only.csv",
+      "status": "NO_NEW_DATA",
+      "message": "header only, no records",
+      "rows_read": 0,
+      "rows_rejected": 0,
+      "rows_skipped_by_watermark": 0,
+      "rows_collapsed_in_batch": 0,
+      "rows_inserted": 0,
+      "rows_updated": 0,
+      "watermark_before": "2026-01-08T05:00:00Z",
+      "watermark_after": "2026-01-08T05:00:00Z"
+    },
+    "empty_0bytes": {
+      "source": "tests/empty_0bytes.csv",
+      "status": "ERROR",
+      "message": "source file is empty (0 bytes, no header)",
+      "rows_read": 0,
+      "rows_rejected": 0,
+      "rows_skipped_by_watermark": 0,
+      "rows_collapsed_in_batch": 0,
+      "rows_inserted": 0,
+      "rows_updated": 0,
+      "watermark_before": "2026-01-08T05:00:00Z",
+      "watermark_after": "2026-01-08T05:00:00Z"
+    },
+    "missing_file": {
+      "source": "tests/does_not_exist.csv",
+      "status": "ERROR",
+      "message": "source file not found",
+      "rows_read": 0,
+      "rows_rejected": 0,
+      "rows_skipped_by_watermark": 0,
+      "rows_collapsed_in_batch": 0,
+      "rows_inserted": 0,
+      "rows_updated": 0,
+      "watermark_before": "2026-01-08T05:00:00Z",
+      "watermark_after": "2026-01-08T05:00:00Z"
+    },
+    "missing_columns": {
+      "source": "tests/missing_columns_SYNTHETIC.csv",
+      "status": "ERROR",
+      "message": "missing columns: ['amount', 'status']",
+      "rows_read": 0,
+      "rows_rejected": 0,
+      "rows_skipped_by_watermark": 0,
+      "rows_collapsed_in_batch": 0,
+      "rows_inserted": 0,
+      "rows_updated": 0,
+      "watermark_before": "2026-01-08T05:00:00Z",
+      "watermark_after": "2026-01-08T05:00:00Z"
+    }
+  },
+  "checksum_before": "8bceb0ad749d",
+  "checksum_after": "8bceb0ad749d"
+}

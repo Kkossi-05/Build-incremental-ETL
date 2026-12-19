@@ -1,0 +1,29 @@
+{
+  "run1": {
+    "source": "tests/baseline_rows_001-100_DERIVED.csv",
+    "status": "SUCCESS",
+    "message": "loaded 100 rows",
+    "rows_read": 100,
+    "rows_rejected": 0,
+    "rows_skipped_by_watermark": 0,
+    "rows_collapsed_in_batch": 0,
+    "rows_inserted": 100,
+    "rows_updated": 0,
+    "watermark_before": null,
+    "watermark_after": "2026-01-05T11:00:00Z"
+  },
+  "run2": {
+    "source": "data/practice-data.csv",
+    "status": "SUCCESS",
+    "message": "loaded 60 rows",
+    "rows_read": 160,
+    "rows_rejected": 0,
+    "rows_skipped_by_watermark": 100,
+    "rows_collapsed_in_batch": 0,
+    "rows_inserted": 60,
+    "rows_updated": 0,
+    "watermark_before": "2026-01-05T11:00:00Z",
+    "watermark_after": "2026-01-07T23:00:00Z"
+  },
+  "target_rows": 160
+}

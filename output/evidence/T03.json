@@ -1,0 +1,37 @@
+{
+  "run": {
+    "source": "tests/batch_invalid_SYNTHETIC.csv",
+    "status": "SUCCESS_WITH_REJECTS",
+    "message": "loaded 1 rows; 5 rows rejected (see rejects table)",
+    "rows_read": 6,
+    "rows_rejected": 5,
+    "rows_skipped_by_watermark": 0,
+    "rows_collapsed_in_batch": 0,
+    "rows_inserted": 1,
+    "rows_updated": 0,
+    "watermark_before": "2026-01-08T05:00:00Z",
+    "watermark_after": "2026-01-09T00:00:00Z"
+  },
+  "rejects": [
+    [
+      3,
+      "missing value in order_id"
+    ],
+    [
+      4,
+      "amount is not numeric"
+    ],
+    [
+      5,
+      "amount is negative"
+    ],
+    [
+      6,
+      "updated_at is not valid ISO-8601 UTC (YYYY-MM-DDTHH:MM:SSZ)"
+    ],
+    [
+      7,
+      "order_id does not match ORDER-####"
+    ]
+  ]
+}

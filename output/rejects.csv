@@ -1,0 +1,6 @@
+run_id,source,line_no,reason,raw
+9,tests/batch_invalid_SYNTHETIC.csv,3,missing value in order_id,"{""event_id"": ""EVENT-0171"", ""order_id"": """", ""updated_at"": ""2026-01-09T01:00:00Z"", ""region"": ""South"", ""amount"": ""300"", ""status"": ""open""}"
+9,tests/batch_invalid_SYNTHETIC.csv,4,amount is not numeric,"{""event_id"": ""EVENT-0172"", ""order_id"": ""ORDER-0172"", ""updated_at"": ""2026-01-09T02:00:00Z"", ""region"": ""East"", ""amount"": ""abc"", ""status"": ""pending""}"
+9,tests/batch_invalid_SYNTHETIC.csv,5,amount is negative,"{""event_id"": ""EVENT-0173"", ""order_id"": ""ORDER-0173"", ""updated_at"": ""2026-01-09T03:00:00Z"", ""region"": ""West"", ""amount"": ""-50"", ""status"": ""closed""}"
+9,tests/batch_invalid_SYNTHETIC.csv,6,updated_at is not valid ISO-8601 UTC (YYYY-MM-DDTHH:MM:SSZ),"{""event_id"": ""EVENT-0174"", ""order_id"": ""ORDER-0174"", ""updated_at"": ""2026-13-45 99:99"", ""region"": ""North"", ""amount"": ""120"", ""status"": ""open""}"
+9,tests/batch_invalid_SYNTHETIC.csv,7,order_id does not match ORDER-####,"{""event_id"": ""EVENT-0175"", ""order_id"": ""BADID-9"", ""updated_at"": ""2026-01-09T05:00:00Z"", ""region"": ""South"", ""amount"": ""80"", ""status"": ""open""}"
